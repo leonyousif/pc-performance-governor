@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+release/
+
+# Local databases & runtime logs
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+
+# Environment & secrets
+.env
+.env.local
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Local worktrees (if stored inside repo)
+.worktrees/
+
+# Local AI agent rules & planning context
+AGENTS.md
+context/
