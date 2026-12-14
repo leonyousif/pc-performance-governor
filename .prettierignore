@@ -1,0 +1,8 @@
+bun.lock
+dist/
+build/
+out/
+release/
+coverage/
+context/
+AGENTS.md

@@ -6,6 +6,8 @@ dist/
 build/
 out/
 release/
+coverage/
+*.tsbuildinfo
 
 # Local databases & runtime logs
 *.sqlite

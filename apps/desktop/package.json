@@ -1,0 +1,15 @@
+{
+  "name": "@governor/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@governor/autopsy": "workspace:*",
+    "@governor/contracts": "workspace:*",
+    "@governor/governor": "workspace:*",
+    "@governor/telemetry": "workspace:*"
+  }
+}
