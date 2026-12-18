@@ -7,8 +7,8 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@governor/autopsy": "workspace:*",
     "@governor/contracts": "workspace:*",
+    "@governor/diagnostics": "workspace:*",
     "@governor/governor": "workspace:*",
     "@governor/telemetry": "workspace:*"
   }
